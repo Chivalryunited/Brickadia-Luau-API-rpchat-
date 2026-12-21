@@ -1,3 +1,4 @@
+print("[RPChat] SERVER SCRIPT IS RUNNING!")
 --!strict
 -- RPChat v0.1 - Core roleplay chat
 -- Place this file at: rpchat/server/server.luau
@@ -170,7 +171,7 @@ local function handleCommand(event: PlayerCommandIntercept)
 end
 
 -- Intercept normal, non-command chat and relay it as local in-character chat.
-Player.Chat.Intercept(function(event: PlayerChatIntercept)
+Player.Chat:Intercept(function(event: PlayerChatIntercept)
     event:Cancel()
 
     local message = cleanMessage(event.message)
@@ -186,7 +187,7 @@ end)
 
 -- Intercept only RPChat commands. Unknown commands remain available to the game
 -- and to other mods.
-Player.Command.Intercept(function(event: PlayerCommandIntercept)
+Player.Command:Intercept(function(event: PlayerCommandIntercept)
     handleCommand(event)
 end)
 
