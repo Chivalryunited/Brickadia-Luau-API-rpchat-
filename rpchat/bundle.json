@@ -1,0 +1,38 @@
+{
+	"type": "Mod",
+	"id": "00000000-0000-0000-0000-000000000000",
+	"modId": "rpchat",
+	"name": "Rpchat",
+	"version": "1.0.0",
+	"galleryVersion": 0,
+	"tags": [],
+	"authors": [
+		{
+			"id": "36d74a60-3c6f-4dd3-b7da-eb372a69b8c2",
+			"name": "Proscrito"
+		}
+	],
+	"createdAt": "2026.12.21-20.58.21",
+	"updatedAt": "2026.12.21-20.58.21",
+	"description": "",
+	"color":
+	{
+		"r": 1,
+		"g": 1,
+		"b": 1,
+		"a": 1
+	},
+	"dependencies": [
+		{
+			"id": "00000000-0000-0000-0000-000000000000",
+			"modId": "base",
+			"name": "Brickadia",
+			"version": ">=0.4.0",
+			"type": "Required",
+			"order": "After",
+			"bAutoDetected": false
+		}
+	],
+	"gameVersion": "CL18366",
+	"aiDisclosure": "Unset"
+}
